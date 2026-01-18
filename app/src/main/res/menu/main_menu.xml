@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/menu_home" android:title="Home" android:icon="@drawable/ic_menu_home" app:showAsAction="always"/>
+    <item android:id="@+id/menu_about" android:title="About Me" />
+    <item android:id="@+id/menu_hobbies" android:title="Hobbies" />
+    <item android:id="@+id/menu_skills" android:title="Skills" />
+    <item android:id="@+id/menu_resume" android:title="Resume" />
+    <item android:id="@+id/menu_links" android:title="Links">
+        <menu>
+            <item android:id="@+id/menu_uitm" android:title="UiTM" />
+            <item android:id="@+id/menu_istudent" android:title="iStudent Portal" />
+        </menu>
+    </item>
+</menu>
